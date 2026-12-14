@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.12",
-  "apk": "apk/BtMusic-14.apk",
-  "sha256": "f4f1c7febe483f927e9147db2099ce1cd6ca07a61ddcfcd857935cf49ce911b0",
-  "size": 70904,
-  "notes": "Night mode",
-  "date": 1797255001
+  "versionCode": 15,
+  "versionName": "1.13",
+  "apk": "apk/BtMusic-15.apk",
+  "sha256": "893331ffe991c66aa83cba05f8e32d234dd9a2d97b1f7cf3e76e140517955617",
+  "size": 77316,
+  "notes": "Big-button drive mode",
+  "date": 1797255247
 }
