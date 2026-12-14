@@ -1,8 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "apk/BtMusic-5.apk",
-  "sha256": "4c9b24dc3c2f53a8c6daf4d1965d796f71e82e486459952ddcdcfc9ae3df74d9",
-  "size": 44538,
-  "notes": "Download progress bar for updates."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "apk/BtMusic-6.apk",
+  "sha256": "5597582cdd9aad5ced666686cec3739f022e38c6822a736f208fbf4d468e245b",
+  "size": 47291,
+  "notes": "Version picker with rollback; silent updates when installed as a system app.",
+  "date": 1797244452
 }
