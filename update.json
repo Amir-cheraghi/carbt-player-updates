@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.10",
-  "apk": "apk/BtMusic-12.apk",
-  "sha256": "ce9fe0faf985cd93d34e38512e44f5b2b37f126e50108158021e3248084fbd1a",
-  "size": 61269,
-  "notes": "Shows speed and the speed volume boost",
-  "date": 1797247138
+  "versionCode": 13,
+  "versionName": "1.11",
+  "apk": "apk/BtMusic-13.apk",
+  "sha256": "dd9996da15424122a4f8fc6a3465d31b3db51dd3ec4f9ee2a7e96ba8c7692336",
+  "size": 64742,
+  "notes": "Remembers volume per phone",
+  "date": 1797251253
 }
