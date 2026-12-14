@@ -1,10 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "apk/BtMusic-6.apk",
-  "sha256": "5597582cdd9aad5ced666686cec3739f022e38c6822a736f208fbf4d468e245b",
-  "size": 47291,
-  "notes": "Rollback to v1.5. Version picker with rollback; silent updates when installed as a system app.",
-  "date": 1797244452,
-  "rollback": true
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "apk/BtMusic-7.apk",
+  "sha256": "3faab5d212d43891412855faf9f1f8e9cb2b8f18019bc657d5439c87350b515f",
+  "size": 47366,
+  "notes": "Shows \"Checking for updates\u2026\" while checking.",
+  "date": 1797245799
 }
