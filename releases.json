@@ -1,5 +1,14 @@
 [
   {
+    "versionCode": 8,
+    "versionName": "1.7",
+    "apk": "apk/BtMusic-8.apk",
+    "sha256": "574a76250d346e894025f7d8b3bb78980ae05a8738d6e31dcdbde4d8eefde2c2",
+    "size": 49810,
+    "notes": "Auto-play when the car turns on",
+    "date": 1797246462
+  },
+  {
     "versionCode": 7,
     "versionName": "1.6",
     "apk": "apk/BtMusic-7.apk",
