@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.9.1",
-  "apk": "apk/BtMusic-11.apk",
-  "sha256": "7be0fd64d23cef353c67bfd82bafc27f07cc00149b86a7101db45b084e61ef9c",
-  "size": 60189,
-  "notes": "Features switches (Repair \u2192 Features): auto-play, speed volume, lyrics, album covers",
-  "date": 1797247035
+  "versionCode": 12,
+  "versionName": "1.10",
+  "apk": "apk/BtMusic-12.apk",
+  "sha256": "ce9fe0faf985cd93d34e38512e44f5b2b37f126e50108158021e3248084fbd1a",
+  "size": 61269,
+  "notes": "Shows speed and the speed volume boost",
+  "date": 1797247138
 }
