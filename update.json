@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "1.16",
-  "apk": "apk/BtMusic-18.apk",
-  "sha256": "700651eab0f011d39e46d6418a2b898c8de5776d730b39d4460e97eb2955deba",
-  "size": 117143,
-  "notes": "Own home screen (switch on in Features)",
-  "date": 1797256656
+  "versionCode": 19,
+  "versionName": "1.17",
+  "apk": "apk/BtMusic-19.apk",
+  "sha256": "fb1bbb7b1b55bdf956d3479d6bed099937dd6c85b4405cd80b88b38e47f27bb7",
+  "size": 7722317,
+  "notes": "3D map view (offline)",
+  "date": 1797268994
 }
