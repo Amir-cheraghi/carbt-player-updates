@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "1.17",
-  "apk": "apk/BtMusic-19.apk",
-  "sha256": "fb1bbb7b1b55bdf956d3479d6bed099937dd6c85b4405cd80b88b38e47f27bb7",
-  "size": 7722317,
-  "notes": "3D map view (offline)",
-  "date": 1797268994
+  "versionCode": 20,
+  "versionName": "1.17.1",
+  "apk": "apk/BtMusic-20.apk",
+  "sha256": "6557bf911edb6f4a528bcfac2c1646d5f8ec6ecd06e8a5106d4bf5d89b98dfcf",
+  "size": 7735345,
+  "notes": "Fixes lyrics offline, stuck speed on player, trip details",
+  "date": 1797269473
 }
