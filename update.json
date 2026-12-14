@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.14",
-  "apk": "apk/BtMusic-16.apk",
-  "sha256": "9211613c26c5a5395da0ec0aea81aa0dbbaf0e1906792a57dec36c0c6ba0f36e",
-  "size": 85925,
-  "notes": "Remote logs and commands",
-  "date": 1797255617
+  "versionCode": 17,
+  "versionName": "1.15",
+  "apk": "apk/BtMusic-17.apk",
+  "sha256": "6f0f54f03a7693e6704753d76092eeb4541ec0d972f6c1cc14ba61a9330ad488",
+  "size": 102302,
+  "notes": "Trip logger",
+  "date": 1797256122
 }
