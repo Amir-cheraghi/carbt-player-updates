@@ -1,5 +1,14 @@
 [
   {
+    "versionCode": 7,
+    "versionName": "1.6",
+    "apk": "apk/BtMusic-7.apk",
+    "sha256": "3faab5d212d43891412855faf9f1f8e9cb2b8f18019bc657d5439c87350b515f",
+    "size": 47366,
+    "notes": "Shows \"Checking for updates\u2026\" while checking.",
+    "date": 1797245799
+  },
+  {
     "versionCode": 6,
     "versionName": "1.5",
     "apk": "apk/BtMusic-6.apk",
