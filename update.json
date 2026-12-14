@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apk": "apk/BtMusic-10.apk",
-  "sha256": "5ad217040d9bc41b3ae1fc1efe202caa065aab39ebd7744182a65da66cca5229",
-  "size": 59021,
-  "notes": "Lyrics panel",
-  "date": 1797246900
+  "versionCode": 11,
+  "versionName": "1.9.1",
+  "apk": "apk/BtMusic-11.apk",
+  "sha256": "7be0fd64d23cef353c67bfd82bafc27f07cc00149b86a7101db45b084e61ef9c",
+  "size": 60189,
+  "notes": "Features switches (Repair \u2192 Features): auto-play, speed volume, lyrics, album covers",
+  "date": 1797247035
 }
