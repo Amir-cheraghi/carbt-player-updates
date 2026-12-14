@@ -1,5 +1,14 @@
 [
   {
+    "versionCode": 18,
+    "versionName": "1.16",
+    "apk": "apk/BtMusic-18.apk",
+    "sha256": "700651eab0f011d39e46d6418a2b898c8de5776d730b39d4460e97eb2955deba",
+    "size": 117143,
+    "notes": "Own home screen (switch on in Features)",
+    "date": 1797256656
+  },
+  {
     "versionCode": 17,
     "versionName": "1.15",
     "apk": "apk/BtMusic-17.apk",
