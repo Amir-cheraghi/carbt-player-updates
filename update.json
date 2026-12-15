@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "1.17.1",
-  "apk": "apk/BtMusic-20.apk",
-  "sha256": "6557bf911edb6f4a528bcfac2c1646d5f8ec6ecd06e8a5106d4bf5d89b98dfcf",
-  "size": 7735345,
-  "notes": "Fixes lyrics offline, stuck speed on player, trip details",
-  "date": 1797269473
+  "versionCode": 21,
+  "versionName": "1.18",
+  "apk": "apk/BtMusic-21.apk",
+  "sha256": "b23008016220b658262417df697ca795d9691ff2b910c34b2f5019431905fecd",
+  "size": 7737889,
+  "notes": "Volume and lyrics on the home screen; car marker on the map",
+  "date": 1797323191
 }

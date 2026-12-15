@@ -1,5 +1,14 @@
 [
   {
+    "versionCode": 21,
+    "versionName": "1.18",
+    "apk": "apk/BtMusic-21.apk",
+    "sha256": "b23008016220b658262417df697ca795d9691ff2b910c34b2f5019431905fecd",
+    "size": 7737889,
+    "notes": "Volume and lyrics on the home screen; car marker on the map",
+    "date": 1797323191
+  },
+  {
     "versionCode": 20,
     "versionName": "1.17.1",
     "apk": "apk/BtMusic-20.apk",
