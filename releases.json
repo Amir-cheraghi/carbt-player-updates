@@ -1,5 +1,14 @@
 [
   {
+    "versionCode": 22,
+    "versionName": "1.18.1",
+    "apk": "apk/BtMusic-22.apk",
+    "sha256": "c827db53d1db8dab6f65f02ae4de5e1c7d31eb5da4ffa01c479256d1cd85609a",
+    "size": 7745616,
+    "notes": "Keeps the clock right after sleep (network or GPS)",
+    "date": 1797413150
+  },
+  {
     "versionCode": 21,
     "versionName": "1.18",
     "apk": "apk/BtMusic-21.apk",
