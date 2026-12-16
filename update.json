@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.20",
-  "apk": "apk/BtMusic-24.apk",
-  "sha256": "85bb2591fdc0bf8bee6180234857393abdb99d4b654f4cf2d45ee37fe87002b6",
-  "size": 7760415,
-  "notes": "Camera button on home (opens the car's camera view), music keeps playing lower on reverse instead of the unit's mute (switch in Features), faster Wi-Fi after wake",
-  "date": 1797414767
+  "versionCode": 25,
+  "versionName": "1.21",
+  "apk": "apk/BtMusic-25.apk",
+  "sha256": "620e6803b8fc7378f73d41580c54e6137a83e07b79a0f8cab5bb6f5dad0c7302",
+  "size": 7800611,
+  "notes": "Calls screen",
+  "date": 1797416018
 }
