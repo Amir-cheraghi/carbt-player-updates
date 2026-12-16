@@ -1,5 +1,14 @@
 [
   {
+    "versionCode": 23,
+    "versionName": "1.19",
+    "apk": "apk/BtMusic-23.apk",
+    "sha256": "ff757d791f96d41f59f52c1b72f2b1c6d15c1b3b7fd75a0505e8d7c6471cb336",
+    "size": 7757228,
+    "notes": "Speed limits from the offline map",
+    "date": 1797414063
+  },
+  {
     "versionCode": 22,
     "versionName": "1.18.1",
     "apk": "apk/BtMusic-22.apk",
