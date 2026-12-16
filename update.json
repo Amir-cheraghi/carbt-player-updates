@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.19",
-  "apk": "apk/BtMusic-23.apk",
-  "sha256": "ff757d791f96d41f59f52c1b72f2b1c6d15c1b3b7fd75a0505e8d7c6471cb336",
-  "size": 7757228,
-  "notes": "Speed limits from the offline map",
-  "date": 1797414063
+  "versionCode": 24,
+  "versionName": "1.20",
+  "apk": "apk/BtMusic-24.apk",
+  "sha256": "85bb2591fdc0bf8bee6180234857393abdb99d4b654f4cf2d45ee37fe87002b6",
+  "size": 7760415,
+  "notes": "Camera button on home (opens the car's camera view), music keeps playing lower on reverse instead of the unit's mute (switch in Features), faster Wi-Fi after wake",
+  "date": 1797414767
 }
