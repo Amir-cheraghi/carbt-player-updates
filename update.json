@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "1.21.1",
-  "apk": "apk/BtMusic-26.apk",
-  "sha256": "1bc9933a046468c82c279f395ea27942b1d1711161a12b57ce062d39eb2da5bb",
-  "size": 7788249,
-  "notes": "Calls: no contact sync, no music resume (the phone does it); favourites can be named",
-  "date": 1797508604
+  "versionCode": 27,
+  "versionName": "1.22",
+  "apk": "apk/BtMusic-27.apk",
+  "sha256": "449802a3f0676b4f514353ac5896b33861a96c293d6333be0c063cfdee5dbe13",
+  "size": 7810264,
+  "notes": "Service reminders (km and date, odometer correction, Persian calendar); clock fix (WRITE_SETTINGS); home Camera button removed",
+  "date": 1797509168
 }
